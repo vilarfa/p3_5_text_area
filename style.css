@@ -1,0 +1,29 @@
+html, body {
+  margin: 0;
+  padding: 0;
+          box-sizing: border-box;
+
+}
+
+canvas {
+  display: block;
+}
+
+*{
+      
+      @font-face {
+        font-family: RobotoMono;
+        src: url('font/static/RobotoMono-Regular.ttf');
+      }}
+body, 
+textarea {
+  font-family: RobotoMono;
+  position: relative;
+  top: 0;    
+  left: 0;
+  padding: 1em;
+  margin: 1em;
+  background-color: rgb(255, 247, 236);
+  width: 20em;
+  height: 10em;
+}
